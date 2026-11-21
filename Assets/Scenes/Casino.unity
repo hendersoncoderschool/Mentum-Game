@@ -22482,6 +22482,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1265804923607747154, guid: 8338c08e9f0055646a2113001a1004a4, type: 3}
+      propertyPath: m_BodyType
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2163513980455501010, guid: 8338c08e9f0055646a2113001a1004a4, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.3
@@ -22525,6 +22529,14 @@ PrefabInstance:
     - target: {fileID: 4093770985003977488, guid: 8338c08e9f0055646a2113001a1004a4, type: 3}
       propertyPath: m_Name
       value: PaddleTest
+      objectReference: {fileID: 0}
+    - target: {fileID: 5158755052119669667, guid: 8338c08e9f0055646a2113001a1004a4, type: 3}
+      propertyPath: m_UseMotor
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5158755052119669667, guid: 8338c08e9f0055646a2113001a1004a4, type: 3}
+      propertyPath: m_UseLimits
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

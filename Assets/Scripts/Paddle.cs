@@ -13,8 +13,6 @@ public class Paddle : MonoBehaviour
     public GameObject Player;
     float targetAngle;
     Rigidbody2D rb;
-    HingeJoint2D hinge;
-    public float MaxMotorTorque = 100f;
     // Start is called before the first frame update
     void Start()
     {
@@ -22,8 +20,6 @@ public class Paddle : MonoBehaviour
         Player = GameObject.FindWithTag("Player");
         ActiveRotation = RestingRotation - ChangeRotation;
         rb = GetComponent<Rigidbody2D>();
-        hinge = GetComponent<HingeJoint2D>();
-        hinge.useMotor = true;
     }
 
     // Update is called once per frame
@@ -39,20 +35,7 @@ public class Paddle : MonoBehaviour
             targetAngle = RestingRotation;
         }
         float currentAngle = rb.rotation;
-        float angleDifference = Mathf.DeltaAngle(currentAngle, targetAngle);
-        JointMotor2D motor = hinge.motor;
-
-        motor.motorSpeed = Mathf.Sign(angleDifference) * TravelSpeed;
-        motor.maxMotorTorque = MaxMotorTorque;
-
-        if (Mathf.Abs(angleDifference) < 1)
-        {
-            motor.motorSpeed = 0f;
-        }
-
-        hinge.motor = motor;
-
-        /*float newAngle = Mathf.MoveTowardsAngle(currentAngle, targetAngle, TravelSpeed * Time.deltaTime);
-        rb.MoveRotation(newAngle);*/
+        float newAngle = Mathf.MoveTowardsAngle(currentAngle, targetAngle, TravelSpeed * Time.deltaTime);
+        rb.MoveRotation(newAngle);
     }
 }
