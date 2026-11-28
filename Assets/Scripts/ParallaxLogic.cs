@@ -14,7 +14,7 @@ public class ParallaxLogic : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        Camera = GameObject.FindWithTag("CameraTarget");
+        Camera = GameObject.FindWithTag("MainCamera");
         OrginX = transform.position.x;
         OrginY = transform.position.y;
         /*print(OrginX);
