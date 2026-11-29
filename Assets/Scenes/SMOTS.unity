@@ -7300,7 +7300,7 @@ MonoBehaviour:
   m_ShowCameraFrustum: 1
   m_IgnoreTimeScale: 0
   m_WorldUpOverride: {fileID: 0}
-  m_UpdateMethod: 0
+  m_UpdateMethod: 2
   m_BlendUpdateMethod: 1
   m_DefaultBlend:
     m_Style: 1
@@ -24031,7 +24031,7 @@ ParticleSystemRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 100
   m_RenderMode: 0
   m_MeshDistribution: 0
   m_SortMode: 0
@@ -32822,7 +32822,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e2f678d21cbab94489fd5ec36552a5a5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  windStrength: 40
+  windStrength: 100
   windDirection: {x: 1, y: 0}
 --- !u!1001 &2050932544
 PrefabInstance:
