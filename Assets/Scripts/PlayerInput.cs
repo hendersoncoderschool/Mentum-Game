@@ -273,6 +273,7 @@ public class PlayerInput : MonoBehaviour
         transform.position = SpawnPoint;
         RB.velocity = Vector3.zero;
         RB.angularVelocity = 0;
+        PlayerMoChanges = PlayerMaxMoChanges;
     }
 
 
