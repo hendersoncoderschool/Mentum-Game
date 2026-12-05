@@ -158,9 +158,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   TravelSpeed: 5000
   ChangeRotation: -60
-  ControlKey: z
+  ControlKey: q
   Player: {fileID: 0}
-  MaxMotorTorque: 100
 --- !u!50 &1265804923607747154
 Rigidbody2D:
   serializedVersion: 4
@@ -205,11 +204,11 @@ HingeJoint2D:
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0.3, y: -11.26}
-  m_UseMotor: 1
+  m_UseMotor: 0
   m_Motor:
     m_MotorSpeed: 0
     m_MaximumMotorForce: 100
-  m_UseLimits: 1
+  m_UseLimits: 0
   m_AngleLimits:
     m_LowerAngle: -40
     m_UpperAngle: 0

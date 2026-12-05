@@ -3855,25 +3855,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4232891541979557381, guid: d74190460f150814d83d5609c08887e5, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4232891541979557381, guid: d74190460f150814d83d5609c08887e5, type: 3}
+      propertyPath: windStrength
+      value: 100
+      objectReference: {fileID: 0}
     - target: {fileID: 7558702356214937534, guid: d74190460f150814d83d5609c08887e5, type: 3}
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
-    - target: {fileID: 7558702356214937534, guid: d74190460f150814d83d5609c08887e5, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 8370157396960470998, guid: d74190460f150814d83d5609c08887e5, type: 3}
-      propertyPath: m_Mass
-      value: 0.7853982
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7558702356214937534, guid: d74190460f150814d83d5609c08887e5, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2049884736}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d74190460f150814d83d5609c08887e5, type: 3}
 --- !u!1 &225042176
 GameObject:
@@ -23985,7 +23982,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -100, y: 0, z: 50}
-  m_LocalScale: {x: 1, y: 0.25, z: 1}
+  m_LocalScale: {x: 1, y: 0.125, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 519420032}
@@ -32805,25 +32802,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!1 &2049884730 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7558702356214937534, guid: d74190460f150814d83d5609c08887e5, type: 3}
-  m_PrefabInstance: {fileID: 223731024}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &2049884736
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2049884730}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e2f678d21cbab94489fd5ec36552a5a5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  windStrength: 100
-  windDirection: {x: 1, y: 0}
 --- !u!1001 &2050932544
 PrefabInstance:
   m_ObjectHideFlags: 0

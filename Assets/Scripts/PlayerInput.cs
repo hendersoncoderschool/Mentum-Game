@@ -26,6 +26,9 @@ public class PlayerInput : MonoBehaviour
     private int CheckpointNum = 0;
     public bool CanControl = true;
     public AudioClip sfx_explosion;
+    public AudioClip sfx_MoChange;
+    public AudioClip sfx_dash;
+
     AudioSource audioSource;
 
     public int PlayerMaxMoChanges;
@@ -78,6 +81,7 @@ public class PlayerInput : MonoBehaviour
             {
                 if (Dash == false)
                 {
+                    audioSource.PlayOneShot(sfx_dash, 1);
                     Dash = true;
                     InitVel = RB.velocity;
                     if (Mathf.Abs(RB.velocity.x) +  Mathf.Abs(RB.velocity.y) < 0.5f)
@@ -102,6 +106,9 @@ public class PlayerInput : MonoBehaviour
 
         if (Input.GetMouseButtonUp(1) && CanControl && PlayerMoChanges > 0)
         {
+            audioSource.pitch = (0.8f + (0.1f * PlayerMoChanges));
+            audioSource.PlayOneShot(sfx_MoChange, 1);
+
             //Remove MoChange
             PlayerMoChanges -= 1;
 
@@ -274,6 +281,7 @@ public class PlayerInput : MonoBehaviour
         Dash = false;
         collisionPoint = (collision.GetContact(0).point);
         //print("Touched Ground");
+        audioSource.pitch = 1;
         PlayerMoChanges = PlayerMaxMoChanges;
     }
     public void ChangeSpawnPoint(Vector3 NewSpawnPoint, int NewCheckpointPriority)

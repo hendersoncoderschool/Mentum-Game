@@ -545,8 +545,9 @@ GameObject:
   - component: {fileID: 5583634660869168393}
   - component: {fileID: 8370157396960470998}
   - component: {fileID: 1352983285727401573}
+  - component: {fileID: 4232891541979557381}
   - component: {fileID: 8531556592263345609}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Player
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -712,8 +713,24 @@ MonoBehaviour:
     m_Bits: 128
   CanControl: 1
   sfx_explosion: {fileID: 8300000, guid: e1f97f82e5caf8a49bd2b7be7cdea90d, type: 3}
+  sfx_MoChange: {fileID: 8300000, guid: ea244f0b4684942489745fd109f09b67, type: 3}
+  sfx_dash: {fileID: 8300000, guid: d12ca739d2b7e864ea7cd7953363bc1a, type: 3}
   PlayerMaxMoChanges: 3
   PlayerMoChanges: 0
+--- !u!114 &4232891541979557381
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7558702356214937534}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2f678d21cbab94489fd5ec36552a5a5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  windStrength: 100
+  windDirection: {x: 1, y: 0}
 --- !u!82 &8531556592263345609
 AudioSource:
   m_ObjectHideFlags: 0
@@ -724,7 +741,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 24300002, guid: 2838abfedf961ee4aa645dc00c3e574c, type: 2}
-  m_audioClip: {fileID: 8300000, guid: e1f97f82e5caf8a49bd2b7be7cdea90d, type: 3}
+  m_audioClip: {fileID: 0}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
