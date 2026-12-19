@@ -25,8 +25,14 @@ public class WindLogic : MonoBehaviour
         WindVelocity.x = PlayerWindAffected.windStrength * 0.5f;
         var WindRate = ParticleSystem.emission.rateOverTime;
         WindRate = PlayerWindAffected.windStrength;
-        var WindLifetime = ParticleSystem.main;
-        WindLifetime.startLifetime = 1/(PlayerWindAffected.windStrength/400);
+        var WindMain = ParticleSystem.main;
+        WindMain.startLifetime = 1/(PlayerWindAffected.windStrength/400);
+        WindMain.startSizeX = new ParticleSystem.MinMaxCurve(0.5f, PlayerWindAffected.windStrength/50);
+        //WindMain.startSizeMultiplier = 2;
+        //WindMain.startSizeX.constantMax = 5;
+        //WindMain.startSizeX.constantMin = 5;
+        print (WindMain.startSizeX.constantMin);
+        print(WindMain.startSizeX.constantMax);
         //elapsedtime += Time.deltaTime;
         //WindLifetime.startLifetime = elapsedtime;
 
